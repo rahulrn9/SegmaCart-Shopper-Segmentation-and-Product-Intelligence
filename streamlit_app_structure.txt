@@ -1,0 +1,10 @@
+Main Files:
+- app.py : Main launcher
+- requirements.txt
+
+Folders:
+- pages/ : UI modules for each tab
+- models/ : ML models (pkl)
+- data/ : Cleaned transaction & RFM data
+- images/ : EDA & cluster plots
+- utils/ : Auth, GSheets, helpers

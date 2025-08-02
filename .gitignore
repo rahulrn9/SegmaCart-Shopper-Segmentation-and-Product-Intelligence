@@ -1,0 +1,50 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Streamlit logs
+.streamlit/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/project settings
+.vscode/
+.idea/
+*.swp
+
+# Data & model outputs (optional - uncomment if needed)
+# data/
+# models/
+# *.csv
+# *.pkl
+# *.xlsx
+
+# Images (optional)
+# images/
+
+# Google credentials
+credentials.json
+token.json
+
+# Python test output
+htmlcov/
+coverage.xml
+*.cover
+.cache/
+nosetests.xml
+*.log
